@@ -3189,7 +3189,7 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 13.9,
+        "pulls": 10.1,
         "rewards": {
           "arsenal": 0,
           "basic": 4,
@@ -3197,8 +3197,8 @@ export const GENERATED_PATCHES = [
           "firewalker": 0,
           "hues": 0,
           "messenger": 0,
-          "origeometry": 11,
-          "oroberyl": 6970
+          "origeometry": 9,
+          "oroberyl": 5065
         },
         "costs": {
           "arsenal": 0,
@@ -3218,7 +3218,7 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 9.2,
+        "pulls": 7.8,
         "rewards": {
           "arsenal": 0,
           "basic": 0,
@@ -3227,7 +3227,7 @@ export const GENERATED_PATCHES = [
           "hues": 0,
           "messenger": 0,
           "origeometry": 0,
-          "oroberyl": 4609
+          "oroberyl": 3909
         },
         "costs": {
           "arsenal": 0,
@@ -3600,14 +3600,14 @@ export const GENERATED_PATCHES_META = {
   "gameId": "arknights-endfield",
   "spreadsheetId": "1zGNuQ53R7c190RG40dHxcHv8tJuT3cBaclm8CjI-luY",
   "sheets": [
-    "1.6",
     "1.7",
     "1.0",
     "1.1",
     "1.2",
     "1.3",
     "1.4",
-    "1.5"
+    "1.5",
+    "1.6"
   ],
-  "generatedAt": "2026-11-23T15:39:29Z"
+  "generatedAt": "2026-11-30T16:28:21Z"
 };

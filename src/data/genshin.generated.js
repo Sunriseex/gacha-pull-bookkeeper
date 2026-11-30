@@ -15187,7 +15187,7 @@ export const GENERATED_PATCHES = [
           "acquaintFate": 8,
           "genesisCrystal": 0,
           "intertwinedFate": 2,
-          "primogem": 5081,
+          "primogem": 5181,
           "starglitter": 0
         },
         "costs": {
@@ -15337,7 +15337,7 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 39.8,
+        "pulls": 39.7,
         "rewards": {
           "acquaintFate": 0,
           "genesisCrystal": 0,
@@ -15778,10 +15778,10 @@ export const GENERATED_PATCHES = [
         "optionKey": null,
         "countInPulls": true,
         "rewards": {
-          "acquaintFate": 6,
+          "acquaintFate": 4,
           "genesisCrystal": 0,
           "intertwinedFate": 2,
-          "primogem": 3055,
+          "primogem": 3082,
           "starglitter": 0
         },
         "costs": {
@@ -15931,7 +15931,7 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 40.3,
+        "pulls": 40.7,
         "rewards": {
           "acquaintFate": 0,
           "genesisCrystal": 0,
@@ -16043,8 +16043,8 @@ export const GENERATED_PATCHES_META = {
   "gameId": "genshin-impact",
   "spreadsheetId": "1l9HPu2cAzTckdXtr7u-7D8NSKzZNUqOuvbmxERFZ_6w",
   "sheets": [
-    "7.1",
-    "7.2 est.",
+    "7.0",
+    "7.2",
     "1.0",
     "1.1",
     "1.2",
@@ -16096,7 +16096,7 @@ export const GENERATED_PATCHES_META = {
     "6.5",
     "6.6",
     "6.7",
-    "7.0"
+    "7.1"
   ],
-  "generatedAt": "2026-10-26T18:39:56Z"
+  "generatedAt": "2026-11-30T16:28:58Z"
 };
