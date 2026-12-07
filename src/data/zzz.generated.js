@@ -5004,9 +5004,6 @@ export const GENERATED_PATCHES = [
     "versionName": "The Finality of the Day",
     "startDate": "",
     "durationDays": 42,
-    "tags": [
-      "WIP"
-    ],
     "notes": "Generated from Zenless Zone Zero Google Sheets by patchsync",
     "sources": [
       {
@@ -5015,13 +5012,13 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 37.4,
+        "pulls": 39.1,
         "rewards": {
           "boopon": 26,
           "encryptedMasterTape": 10,
           "masterTape": 0,
           "monochrome": 0,
-          "polychrome": 4380
+          "polychrome": 4660
         },
         "costs": {
           "boopon": 0,
@@ -5038,13 +5035,13 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 17.2,
+        "pulls": 22.5,
         "rewards": {
           "boopon": 6,
           "encryptedMasterTape": 1,
           "masterTape": 9,
           "monochrome": 0,
-          "polychrome": 2590
+          "polychrome": 3435
         },
         "costs": {
           "boopon": 0,
@@ -5061,13 +5058,13 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 8.4,
+        "pulls": 8,
         "rewards": {
           "boopon": 0,
           "encryptedMasterTape": 0,
           "masterTape": 0,
           "monochrome": 0,
-          "polychrome": 1343
+          "polychrome": 1283
         },
         "costs": {
           "boopon": 0,
@@ -5244,7 +5241,6 @@ export const GENERATED_PATCHES_META = {
   "gameId": "zenless-zone-zero",
   "spreadsheetId": "2PACX-1vTiSx8OSyx-BZktnpT-fh_pQHjjkD8q3sp3Csy2aOI-8CV_QroqxzhhNjiCZNV4IdzhyK3xbipZn9WD",
   "sheets": [
-    "3.3",
     "3.4",
     "1.0",
     "1.1",
@@ -5265,7 +5261,8 @@ export const GENERATED_PATCHES_META = {
     "2.8",
     "3.0",
     "3.1",
-    "3.2"
+    "3.2",
+    "3.3"
   ],
-  "generatedAt": "2026-11-23T15:39:54Z"
+  "generatedAt": "2026-12-07T16:35:45Z"
 };

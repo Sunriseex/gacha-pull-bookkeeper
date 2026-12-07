@@ -39,9 +39,9 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 153.8,
+        "pulls": 156,
         "rewards": {
-          "astrite": 22213,
+          "astrite": 22553,
           "forgingTide": 0,
           "forgingToken": 0,
           "lunite": 0,
@@ -117,11 +117,11 @@ export const GENERATED_PATCHES = [
         "pulls": 11.2,
         "rewards": {
           "astrite": 3960,
-          "forgingTide": 6,
+          "forgingTide": 7,
           "forgingToken": 0,
           "lunite": 0,
-          "lustrousTide": 11,
-          "radiantTide": 6
+          "lustrousTide": 12,
+          "radiantTide": 7
         },
         "costs": {
           "astrite": 0,
@@ -139,7 +139,7 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 6,
+        "pulls": 7,
         "rewards": {
           "astrite": 0,
           "forgingTide": 0,
@@ -164,7 +164,7 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 11,
+        "pulls": 12,
         "rewards": {
           "astrite": 0,
           "forgingTide": 0,
@@ -4289,9 +4289,9 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 29.3,
+        "pulls": 29.5,
         "rewards": {
-          "astrite": 4689,
+          "astrite": 4724,
           "forgingTide": 0,
           "forgingToken": 0,
           "lunite": 0,
@@ -5758,13 +5758,8 @@ export const GENERATED_PATCHES_META = {
   "gameId": "wuthering-waves",
   "spreadsheetId": "1msSsnWBcXKniykf4rWQCEdk2IQuB9JHy",
   "sheets": [
-    "2.3",
-    "2.4",
-    "2.6",
-    "3.2",
-    "3.6",
-    "3.8 WIP",
     "1.0",
+    "3.3",
     "1.1",
     "1.2",
     "1.3",
@@ -5772,15 +5767,20 @@ export const GENERATED_PATCHES_META = {
     "2.0",
     "2.1",
     "2.2",
+    "2.3",
+    "2.4",
     "2.5",
+    "2.6",
     "2.7",
     "2.8",
     "3.0",
     "3.1",
-    "3.3",
+    "3.2",
     "3.4",
     "3.5",
-    "3.7"
+    "3.6",
+    "3.7",
+    "3.8"
   ],
-  "generatedAt": "2026-11-23T15:39:36Z"
+  "generatedAt": "2026-12-07T16:35:29Z"
 };

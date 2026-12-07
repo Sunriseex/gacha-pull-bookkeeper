@@ -3149,9 +3149,6 @@ export const GENERATED_PATCHES = [
     "versionName": "Meeting You in the World o'Shrooms",
     "startDate": "2026-11-26",
     "durationDays": 42,
-    "tags": [
-      "WIP"
-    ],
     "notes": "Generated from Google Sheets by patchsync",
     "sources": [
       {
@@ -3189,7 +3186,7 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 10.1,
+        "pulls": 11.2,
         "rewards": {
           "arsenal": 0,
           "basic": 4,
@@ -3198,7 +3195,7 @@ export const GENERATED_PATCHES = [
           "hues": 0,
           "messenger": 0,
           "origeometry": 9,
-          "oroberyl": 5065
+          "oroberyl": 5580
         },
         "costs": {
           "arsenal": 0,
@@ -3609,5 +3606,5 @@ export const GENERATED_PATCHES_META = {
     "1.5",
     "1.6"
   ],
-  "generatedAt": "2026-11-30T16:28:21Z"
+  "generatedAt": "2026-12-07T16:35:21Z"
 };
