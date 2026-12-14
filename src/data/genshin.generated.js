@@ -15803,7 +15803,7 @@ export const GENERATED_PATCHES = [
           "acquaintFate": 0,
           "genesisCrystal": 0,
           "intertwinedFate": 0,
-          "primogem": 462.84931507,
+          "primogem": 602.84931507,
           "starglitter": 0
         },
         "costs": {
@@ -15931,7 +15931,304 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 40.7,
+        "pulls": 40.8,
+        "rewards": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 2935.479452,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "shop",
+        "label": "Paimon's Bargains",
+        "gate": "always",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 6.904109589,
+          "genesisCrystal": 0,
+          "intertwinedFate": 6.904109589,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "bpF2P",
+        "label": "Battle Pass - F2P",
+        "gate": "always",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 5,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 60,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "bpPaid",
+        "label": "Battle Pass - Paid Bonus",
+        "gate": "bp2",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 4,
+          "primogem": 680,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "welkin",
+        "label": "Welkin",
+        "gate": "monthly",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 4200,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      }
+    ]
+  },
+  {
+    "id": "7.3",
+    "patch": "7.3",
+    "versionName": "Version 7.3",
+    "startDate": "",
+    "durationDays": 42,
+    "notes": "Generated from Genshin Impact Google Sheets by patchsync",
+    "sources": [
+      {
+        "id": "events",
+        "label": "Events",
+        "gate": "always",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 2420,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "other",
+        "label": "Other New Content",
+        "gate": "always",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 2,
+          "primogem": 155,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "webMail",
+        "label": "Web, Mail, Apologems",
+        "gate": "always",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 442.84931507,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "dailyActivity",
+        "label": "Daily Resin/Commissions",
+        "gate": "always",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "expeditions",
+        "label": "Expeditions",
+        "gate": "always",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "parametric",
+        "label": "Parametric Transformer",
+        "gate": "always",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "weekly",
+        "label": "Weekly Requests \u0026 Bounties",
+        "gate": "always",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "serenitea",
+        "label": "Serenitea Realm Shop",
+        "gate": "always",
+        "optionKey": null,
+        "countInPulls": true,
+        "rewards": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "costs": {
+          "acquaintFate": 0,
+          "genesisCrystal": 0,
+          "intertwinedFate": 0,
+          "primogem": 0,
+          "starglitter": 0
+        },
+        "scalers": []
+      },
+      {
+        "id": "endgame",
+        "label": "Abyss / Imaginarium / Stygian",
+        "gate": "always",
+        "optionKey": null,
+        "countInPulls": true,
+        "pulls": 38.1,
         "rewards": {
           "acquaintFate": 0,
           "genesisCrystal": 0,
@@ -16043,8 +16340,8 @@ export const GENERATED_PATCHES_META = {
   "gameId": "genshin-impact",
   "spreadsheetId": "1l9HPu2cAzTckdXtr7u-7D8NSKzZNUqOuvbmxERFZ_6w",
   "sheets": [
-    "7.0",
     "7.2",
+    "7.3",
     "1.0",
     "1.1",
     "1.2",
@@ -16096,7 +16393,8 @@ export const GENERATED_PATCHES_META = {
     "6.5",
     "6.6",
     "6.7",
+    "7.0",
     "7.1"
   ],
-  "generatedAt": "2026-11-30T16:28:58Z"
+  "generatedAt": "2026-12-14T21:56:22Z"
 };

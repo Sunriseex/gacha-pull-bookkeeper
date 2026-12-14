@@ -3215,7 +3215,7 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 7.8,
+        "pulls": 13.8,
         "rewards": {
           "arsenal": 0,
           "basic": 0,
@@ -3224,7 +3224,7 @@ export const GENERATED_PATCHES = [
           "hues": 0,
           "messenger": 0,
           "origeometry": 0,
-          "oroberyl": 3909
+          "oroberyl": 6909
         },
         "costs": {
           "arsenal": 0,
@@ -3606,5 +3606,5 @@ export const GENERATED_PATCHES_META = {
     "1.5",
     "1.6"
   ],
-  "generatedAt": "2026-12-07T16:35:21Z"
+  "generatedAt": "2026-12-14T21:55:23Z"
 };

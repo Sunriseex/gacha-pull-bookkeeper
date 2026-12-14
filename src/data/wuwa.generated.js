@@ -5506,9 +5506,6 @@ export const GENERATED_PATCHES = [
     "versionName": "Lilies in a Dying Dream",
     "startDate": "2026-11-12",
     "durationDays": 40,
-    "tags": [
-      "WIP"
-    ],
     "notes": "Generated from Wuthering Waves Google Sheets by patchsync",
     "sources": [
       {
@@ -5567,9 +5564,9 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 7.1,
+        "pulls": 12.1,
         "rewards": {
-          "astrite": 1130,
+          "astrite": 1930,
           "forgingTide": 0,
           "forgingToken": 0,
           "lunite": 0,
@@ -5758,8 +5755,8 @@ export const GENERATED_PATCHES_META = {
   "gameId": "wuthering-waves",
   "spreadsheetId": "1msSsnWBcXKniykf4rWQCEdk2IQuB9JHy",
   "sheets": [
+    "3.8",
     "1.0",
-    "3.3",
     "1.1",
     "1.2",
     "1.3",
@@ -5776,11 +5773,11 @@ export const GENERATED_PATCHES_META = {
     "3.0",
     "3.1",
     "3.2",
+    "3.3",
     "3.4",
     "3.5",
     "3.6",
-    "3.7",
-    "3.8"
+    "3.7"
   ],
-  "generatedAt": "2026-12-07T16:35:29Z"
+  "generatedAt": "2026-12-14T21:55:38Z"
 };

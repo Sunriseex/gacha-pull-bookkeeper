@@ -5012,13 +5012,13 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 39.1,
+        "pulls": 38,
         "rewards": {
           "boopon": 26,
           "encryptedMasterTape": 10,
           "masterTape": 0,
           "monochrome": 0,
-          "polychrome": 4660
+          "polychrome": 4480
         },
         "costs": {
           "boopon": 0,
@@ -5035,13 +5035,13 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 22.5,
+        "pulls": 23.6,
         "rewards": {
           "boopon": 6,
           "encryptedMasterTape": 1,
           "masterTape": 9,
           "monochrome": 0,
-          "polychrome": 3435
+          "polychrome": 3615
         },
         "costs": {
           "boopon": 0,
@@ -5264,5 +5264,5 @@ export const GENERATED_PATCHES_META = {
     "3.2",
     "3.3"
   ],
-  "generatedAt": "2026-12-07T16:35:45Z"
+  "generatedAt": "2026-12-14T21:56:07Z"
 };
