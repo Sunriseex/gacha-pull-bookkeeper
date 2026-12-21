@@ -5058,13 +5058,13 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 8,
+        "pulls": 9.9,
         "rewards": {
           "boopon": 0,
           "encryptedMasterTape": 0,
           "masterTape": 0,
           "monochrome": 0,
-          "polychrome": 1283
+          "polychrome": 1583
         },
         "costs": {
           "boopon": 0,
@@ -5264,5 +5264,5 @@ export const GENERATED_PATCHES_META = {
     "3.2",
     "3.3"
   ],
-  "generatedAt": "2026-12-14T21:56:07Z"
+  "generatedAt": "2026-12-21T12:32:44Z"
 };

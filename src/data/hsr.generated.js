@@ -7020,12 +7020,12 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 21.1,
+        "pulls": 19.9,
         "rewards": {
           "oneiricShard": 0,
           "railPass": 0,
           "specialPass": 10,
-          "stellarJade": 1780,
+          "stellarJade": 1580,
           "tracksOfDestiny": 0
         },
         "costs": {
@@ -7043,12 +7043,12 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 6.5,
+        "pulls": 8.600000000000005,
         "rewards": {
           "oneiricShard": 0,
           "railPass": 6,
           "specialPass": 0,
-          "stellarJade": 1035,
+          "stellarJade": 1385,
           "tracksOfDestiny": 0
         },
         "costs": {
@@ -7136,7 +7136,6 @@ export const GENERATED_PATCHES_META = {
   "gameId": "honkai-star-rail",
   "spreadsheetId": "2PACX-1vRIWjzFwAZZoBvKw2oiNaVpppI9atoV0wxuOjulKRJECrg_BN404d7LoKlHp8RMX8hegDr4b8jlHjYy",
   "sheets": [
-    "4.7",
     "4.8",
     "1.0",
     "1.1",
@@ -7168,7 +7167,8 @@ export const GENERATED_PATCHES_META = {
     "4.3",
     "4.4",
     "4.5",
-    "4.6"
+    "4.6",
+    "4.7"
   ],
-  "generatedAt": "2026-12-14T21:56:45Z"
+  "generatedAt": "2026-12-21T12:33:25Z"
 };

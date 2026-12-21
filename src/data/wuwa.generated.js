@@ -5514,9 +5514,9 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 19.6,
+        "pulls": 20.5,
         "rewards": {
-          "astrite": 2340,
+          "astrite": 2480,
           "forgingTide": 0,
           "forgingToken": 0,
           "lunite": 0,
@@ -5564,9 +5564,9 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 12.1,
+        "pulls": 12.4,
         "rewards": {
-          "astrite": 1930,
+          "astrite": 1990,
           "forgingTide": 0,
           "forgingToken": 0,
           "lunite": 0,
@@ -5614,7 +5614,7 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 23.5,
+        "pulls": 23.6,
         "rewards": {
           "astrite": 6160,
           "forgingTide": 7,
@@ -5779,5 +5779,5 @@ export const GENERATED_PATCHES_META = {
     "3.6",
     "3.7"
   ],
-  "generatedAt": "2026-12-14T21:55:38Z"
+  "generatedAt": "2026-12-21T12:32:32Z"
 };
