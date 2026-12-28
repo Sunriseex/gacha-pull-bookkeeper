@@ -7043,12 +7043,12 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 8.600000000000005,
+        "pulls": 9.6,
         "rewards": {
           "oneiricShard": 0,
           "railPass": 6,
           "specialPass": 0,
-          "stellarJade": 1385,
+          "stellarJade": 1535,
           "tracksOfDestiny": 0
         },
         "costs": {
@@ -7170,5 +7170,5 @@ export const GENERATED_PATCHES_META = {
     "4.6",
     "4.7"
   ],
-  "generatedAt": "2026-12-21T12:33:25Z"
+  "generatedAt": "2026-12-28T13:53:09Z"
 };

@@ -2737,7 +2737,7 @@ export const GENERATED_PATCHES = [
         "gate": "always",
         "optionKey": null,
         "countInPulls": true,
-        "pulls": 16.8,
+        "pulls": 16.9,
         "rewards": {
           "arsenal": 0,
           "basic": 4,
@@ -2746,7 +2746,7 @@ export const GENERATED_PATCHES = [
           "hues": 0,
           "messenger": 0,
           "origeometry": 28,
-          "oroberyl": 8410
+          "oroberyl": 8470
         },
         "costs": {
           "arsenal": 0,
@@ -3597,14 +3597,14 @@ export const GENERATED_PATCHES_META = {
   "gameId": "arknights-endfield",
   "spreadsheetId": "1zGNuQ53R7c190RG40dHxcHv8tJuT3cBaclm8CjI-luY",
   "sheets": [
-    "1.7",
+    "1.6",
     "1.0",
     "1.1",
     "1.2",
     "1.3",
     "1.4",
     "1.5",
-    "1.6"
+    "1.7"
   ],
-  "generatedAt": "2026-12-14T21:55:23Z"
+  "generatedAt": "2026-12-28T13:52:02Z"
 };
